@@ -1,0 +1,34 @@
+[project]
+name = "hip"
+version = "0.4"
+description = "HTTP, for everyone."
+readme = "docs/README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "the hip community" },
+]
+classifiers = [
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "truststore",
+]
+
+[project.optional-dependencies]
+trio = [
+    "trio>=0.22,<1",
+]
+
+[dependency-groups]
+dev = [
+    "mkdocs==2.0.dev6",
+    "mypy==2.3.1",
+    "pytest==8.3.5",
+    "pytest-cov==7.1.0",
+    "ruff",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"

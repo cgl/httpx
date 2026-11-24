@@ -1,0 +1,4 @@
+#!/bin/sh -e
+
+uv run --no-sync pytest --cov="hip" --no-cov-on-fail --cov-report= tests
+uv run --no-sync coverage report --show-missing --fail-under=99
